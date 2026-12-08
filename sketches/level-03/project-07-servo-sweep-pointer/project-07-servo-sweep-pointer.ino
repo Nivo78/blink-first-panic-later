@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 07: Servo Sweep & Angle Pointer
+// Blink First, Panic Later — Project 07: Servo Sweep & Angle Pointer
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-03/project-07-servo-sweep-pointer/project-07-servo-sweep-pointer.ino
 // =============================================================================

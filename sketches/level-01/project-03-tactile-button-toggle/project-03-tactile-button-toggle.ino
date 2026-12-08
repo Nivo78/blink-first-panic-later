@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 03: Tactile Button & Debounced Toggle
+// Blink First, Panic Later — Project 03: Tactile Button & Debounced Toggle
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-01/project-03-tactile-button-toggle/project-03-tactile-button-toggle.ino
 // =============================================================================

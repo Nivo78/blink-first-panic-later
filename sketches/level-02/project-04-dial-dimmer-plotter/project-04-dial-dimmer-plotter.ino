@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 04: Dial-Controlled Dimmer & Serial Plotter
+// Blink First, Panic Later — Project 04: Dial-Controlled Dimmer & Serial Plotter
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-02/project-04-dial-dimmer-plotter/project-04-dial-dimmer-plotter.ino
 // =============================================================================

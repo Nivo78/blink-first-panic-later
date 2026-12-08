@@ -1,6 +1,6 @@
 # Project 01: First Blink
 
-From *Blink First Panic Later*, Chapter 1 (Level 1).
+From *Blink First, Panic Later*, Chapter 1 (Level 1).
 
 - **Board:** Arduino Uno R4 WiFi (5V logic)
 - **Boards Manager package:** Arduino UNO R4 Boards

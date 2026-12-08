@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Chapter 2 Bonus: Beating Heart on the LED Matrix
+// Blink First, Panic Later — Chapter 2 Bonus: Beating Heart on the LED Matrix
 // Board: Arduino Uno R4 WiFi (5V Logic) — uses the 12x8 LED matrix built into the board
 // Repo:  sketches/level-01/bonus-02-matrix-heart/bonus-02-matrix-heart.ino
 // No wiring needed. The Arduino_LED_Matrix library comes with the UNO R4 board package.

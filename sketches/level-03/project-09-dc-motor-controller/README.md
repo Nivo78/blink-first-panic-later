@@ -1,6 +1,6 @@
 # Project 09: DC Motor Speed & Direction Controller
 
-From *Blink First Panic Later*, Chapter 9 (Level 3).
+From *Blink First, Panic Later*, Chapter 9 (Level 3).
 
 - **Board:** Arduino Uno R4 WiFi (5V logic)
 - **Boards Manager package:** Arduino UNO R4 Boards

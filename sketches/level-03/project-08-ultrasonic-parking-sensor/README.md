@@ -1,6 +1,6 @@
 # Project 08: Ultrasonic Parking Sensor
 
-From *Blink First Panic Later*, Chapter 8 (Level 3).
+From *Blink First, Panic Later*, Chapter 8 (Level 3).
 
 - **Board:** Arduino Uno R4 WiFi (5V logic)
 - **Boards Manager package:** Arduino UNO R4 Boards

@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 02: Non-Blocking Heartbeat & Traffic Pattern
+// Blink First, Panic Later — Project 02: Non-Blocking Heartbeat & Traffic Pattern
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-01/project-02-non-blocking-heartbeat/project-02-non-blocking-heartbeat.ino
 // =============================================================================

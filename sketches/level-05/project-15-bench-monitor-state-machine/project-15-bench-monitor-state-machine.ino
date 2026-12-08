@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 15: Full Bench Monitor State Machine
+// Blink First, Panic Later — Project 15: Full Bench Monitor State Machine
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-05/project-15-bench-monitor-state-machine/project-15-bench-monitor-state-machine.ino
 // Libraries (Library Manager): "Adafruit BME280 Library", "Adafruit SSD1306", "Adafruit GFX Library"

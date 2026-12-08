@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 10: 3.3V Migration & Onboard RGB Blink
+// Blink First, Panic Later — Project 10: 3.3V Migration & Onboard RGB Blink
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-04/project-10-3v3-migration-rgb-blink/project-10-3v3-migration-rgb-blink.ino
 // =============================================================================

@@ -1,6 +1,6 @@
 # Project 13: Wi-Fi Local Web Switch
 
-From *Blink First Panic Later*, Chapter 13 (Level 5).
+From *Blink First, Panic Later*, Chapter 13 (Level 5).
 
 - **Board:** Arduino Nano ESP32 with Headers, ABX00083 (**3.3V logic — pins are not 5V tolerant**)
 - **Boards Manager package:** Arduino ESP32 Boards

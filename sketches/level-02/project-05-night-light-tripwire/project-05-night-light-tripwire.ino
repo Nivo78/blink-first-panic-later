@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 05: Night-Light Tripwire
+// Blink First, Panic Later — Project 05: Night-Light Tripwire
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-02/project-05-night-light-tripwire/project-05-night-light-tripwire.ino
 // =============================================================================

@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 14: Live Weather / API Fetcher to OLED
+// Blink First, Panic Later — Project 14: Live Weather / API Fetcher to OLED
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-05/project-14-live-weather-oled-fetcher/project-14-live-weather-oled-fetcher.ino
 // Libraries (Library Manager): "ArduinoJson" (v7), "Adafruit SSD1306", "Adafruit GFX Library"

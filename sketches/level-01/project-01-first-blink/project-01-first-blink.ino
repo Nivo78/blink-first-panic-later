@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 01: First Blink
+// Blink First, Panic Later — Project 01: First Blink
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-01/project-01-first-blink/project-01-first-blink.ino
 // =============================================================================

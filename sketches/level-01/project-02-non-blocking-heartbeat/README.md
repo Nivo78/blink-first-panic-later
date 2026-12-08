@@ -1,6 +1,6 @@
 # Project 02: Non-Blocking Heartbeat & Traffic Pattern
 
-From *Blink First Panic Later*, Chapter 2 (Level 1).
+From *Blink First, Panic Later*, Chapter 2 (Level 1).
 
 - **Board:** Arduino Uno R4 WiFi (5V logic)
 - **Boards Manager package:** Arduino UNO R4 Boards

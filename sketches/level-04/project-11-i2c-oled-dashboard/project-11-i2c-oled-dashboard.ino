@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 11: Live I2C OLED Dashboard
+// Blink First, Panic Later — Project 11: Live I2C OLED Dashboard
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-04/project-11-i2c-oled-dashboard/project-11-i2c-oled-dashboard.ino
 // Libraries (Library Manager): "Adafruit SSD1306", "Adafruit GFX Library"

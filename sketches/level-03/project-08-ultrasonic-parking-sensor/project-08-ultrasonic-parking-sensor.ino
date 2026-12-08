@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 08: Ultrasonic Parking Sensor
+// Blink First, Panic Later — Project 08: Ultrasonic Parking Sensor
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-03/project-08-ultrasonic-parking-sensor/project-08-ultrasonic-parking-sensor.ino
 // =============================================================================

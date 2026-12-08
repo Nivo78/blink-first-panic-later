@@ -1,6 +1,6 @@
 # Project 12: Multi-Sensor Bus Scanner & Data Logger
 
-From *Blink First Panic Later*, Chapter 12 (Level 4).
+From *Blink First, Panic Later*, Chapter 12 (Level 4).
 
 - **Board:** Arduino Nano ESP32 with Headers, ABX00083 (**3.3V logic — pins are not 5V tolerant**)
 - **Boards Manager package:** Arduino ESP32 Boards

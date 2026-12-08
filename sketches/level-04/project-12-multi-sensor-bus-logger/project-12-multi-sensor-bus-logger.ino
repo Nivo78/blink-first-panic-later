@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 12: Multi-Sensor Bus Scanner & Data Logger
+// Blink First, Panic Later — Project 12: Multi-Sensor Bus Scanner & Data Logger
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-04/project-12-multi-sensor-bus-logger/project-12-multi-sensor-bus-logger.ino
 // Libraries (Library Manager): "Adafruit BME280 Library" (installs "Adafruit Unified Sensor"),

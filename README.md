@@ -1,6 +1,6 @@
-# Blink First Panic Later — Companion Code
+# Blink First, Panic Later — Companion Code
 
-Every sketch from **Blink First Panic Later: 15 Arduino Projects in Five Levels: From a Blinking LED to a Wi-Fi Bench Monitor** by Michael J. Gauthier (Nivo78).
+Every sketch from **Blink First, Panic Later: 15 Arduino Projects in Five Levels: From a Blinking LED to a Wi-Fi Bench Monitor** by Michael J. Gauthier (Nivo78).
 
 *Panic is scheduled for after the LED lights up.*
 

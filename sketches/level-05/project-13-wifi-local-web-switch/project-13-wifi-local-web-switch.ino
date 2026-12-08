@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 13: Wi-Fi Local Web Switch
+// Blink First, Panic Later — Project 13: Wi-Fi Local Web Switch
 // Board: Arduino Nano ESP32 with Headers, ABX00083 (3.3V Logic — pins are NOT 5V tolerant)
 // Repo:  sketches/level-05/project-13-wifi-local-web-switch/project-13-wifi-local-web-switch.ino
 // Edit arduino_secrets.h (the second tab) with your Wi-Fi name and password first.

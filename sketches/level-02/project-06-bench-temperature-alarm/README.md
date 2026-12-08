@@ -1,6 +1,6 @@
 # Project 06: Bench Temperature Alarm
 
-From *Blink First Panic Later*, Chapter 6 (Level 2).
+From *Blink First, Panic Later*, Chapter 6 (Level 2).
 
 - **Board:** Arduino Uno R4 WiFi (5V logic)
 - **Boards Manager package:** Arduino UNO R4 Boards

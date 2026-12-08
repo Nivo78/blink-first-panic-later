@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 09: DC Motor Speed & Direction Controller
+// Blink First, Panic Later — Project 09: DC Motor Speed & Direction Controller
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-03/project-09-dc-motor-controller/project-09-dc-motor-controller.ino
 // =============================================================================

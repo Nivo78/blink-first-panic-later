@@ -1,5 +1,5 @@
 // =============================================================================
-// Blink First Panic Later — Project 06: Bench Temperature Alarm
+// Blink First, Panic Later — Project 06: Bench Temperature Alarm
 // Board: Arduino Uno R4 WiFi (5V Logic)
 // Repo:  sketches/level-02/project-06-bench-temperature-alarm/project-06-bench-temperature-alarm.ino
 // =============================================================================
