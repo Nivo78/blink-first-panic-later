@@ -7,7 +7,7 @@
 // =============================================================================
 // SECTION: Pin Assignments & Timing Constants
 // =============================================================================
-const int LED_PIN = 8;              // Digital pin connected to LED anode (+) via 1k-ohm resistor
+const int LED_PIN = 8;              // Digital pin connected to LED anode (+) via 560-ohm resistor
 const unsigned long BLINK_MS = 500; // Half-period in milliseconds (500 ms ON, 500 ms OFF)
 
 // =============================================================================

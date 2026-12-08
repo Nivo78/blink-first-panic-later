@@ -7,9 +7,9 @@
 // =============================================================================
 // SECTION: Pin Assignments
 // =============================================================================
-const int RED_PIN = 8;                     // Red LED anode via 1k-ohm resistor
-const int YELLOW_PIN = 9;                  // Yellow LED anode via 1k-ohm resistor
-const int GREEN_PIN = 10;                  // Green LED anode via 1k-ohm resistor
+const int RED_PIN = 8;                     // Red LED anode via 560-ohm resistor
+const int YELLOW_PIN = 9;                  // Yellow LED anode via 560-ohm resistor
+const int GREEN_PIN = 10;                  // Green LED anode via 560-ohm resistor
 const int HEARTBEAT_PIN = LED_BUILTIN;     // Onboard "L" LED (pin 13)
 
 // =============================================================================

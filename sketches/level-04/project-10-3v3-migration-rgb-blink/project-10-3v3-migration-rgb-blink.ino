@@ -7,7 +7,7 @@
 // =============================================================================
 // SECTION: Pin Assignments
 // =============================================================================
-const int EXTERNAL_LED_PIN = 2;            // Red LED (from Project 1) via 1k-ohm resistor
+const int EXTERNAL_LED_PIN = 2;            // Red LED (from Project 1) via 330-ohm resistor
 // The onboard RGB LED uses the core's names LED_RED, LED_GREEN, LED_BLUE (active LOW).
 
 // =============================================================================

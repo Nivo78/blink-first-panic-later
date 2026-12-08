@@ -7,10 +7,10 @@
 // =============================================================================
 // SECTION: Pin Assignments
 // =============================================================================
-const int BLUE_PIN = 6;                    // RGB LED blue leg via 1k-ohm resistor (PWM ~)
+const int BLUE_PIN = 6;                    // RGB LED blue leg via 560-ohm resistor (PWM ~)
 const int BUZZER_PIN = 7;                  // Passive piezo buzzer via 1k-ohm resistor
-const int GREEN_PIN = 5;                   // RGB LED green leg via 1k-ohm resistor (PWM ~)
-const int RED_PIN = 3;                     // RGB LED red leg via 1k-ohm resistor (PWM ~)
+const int GREEN_PIN = 5;                   // RGB LED green leg via 560-ohm resistor (PWM ~)
+const int RED_PIN = 3;                     // RGB LED red leg via 560-ohm resistor (PWM ~)
 const int THERMISTOR_PIN = A2;             // Junction of 10k fixed resistor and thermistor
 
 // =============================================================================

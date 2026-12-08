@@ -13,7 +13,7 @@
 // SECTION: Pin Assignments
 // =============================================================================
 const int BUZZER_PIN = 3;                  // Passive piezo buzzer via 1k-ohm resistor
-const int LED_PIN = 2;                     // Red LED via 1k-ohm resistor (Project 10)
+const int LED_PIN = 2;                     // Red LED via 330-ohm resistor (Project 10)
 
 // =============================================================================
 // SECTION: Timing Constants

@@ -19,7 +19,7 @@
 // =============================================================================
 const int BUTTON_PIN = 4;                  // Pushbutton to GND, internal pull-up
 const int BUZZER_PIN = 3;                  // Passive piezo buzzer via 1k-ohm resistor
-const int LED_PIN = 2;                     // Red alarm LED via 1k-ohm resistor
+const int LED_PIN = 2;                     // Red alarm LED via 330-ohm resistor
 
 // =============================================================================
 // SECTION: Alarm Settings
