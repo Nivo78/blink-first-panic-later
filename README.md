@@ -26,6 +26,7 @@ The code printed in the book comes straight from this repository, so what you do
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | 1 | First Blink | Uno R4 WiFi | `sketches/level-01/project-01-first-blink/` |
 | 2 | 1 | Non-Blocking Heartbeat & Traffic Pattern | Uno R4 WiFi | `sketches/level-01/project-02-non-blocking-heartbeat/` |
+| 2+ | 1 | Bonus: Beating Heart on the LED Matrix | Uno R4 WiFi | `sketches/level-01/bonus-02-matrix-heart/` |
 | 3 | 1 | Tactile Button & Debounced Toggle | Uno R4 WiFi | `sketches/level-01/project-03-tactile-button-toggle/` |
 | 4 | 2 | Dial-Controlled Dimmer & Serial Plotter | Uno R4 WiFi | `sketches/level-02/project-04-dial-dimmer-plotter/` |
 | 5 | 2 | Night-Light Tripwire | Uno R4 WiFi | `sketches/level-02/project-05-night-light-tripwire/` |
